@@ -27,7 +27,7 @@ export const AudioEquipmentPage: React.FC<AudioEquipmentPageProps> = ({
           Audio Equipment
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Complete commercial audio solutions featuring CMX Audio PA mixer amplifiers, dual-channel UHF wireless microphones, wired podium &amp; conference microphones, portable PA systems, and wall/ceiling loudspeakers.
+          Operating as a commercial <strong>sound system &amp; sounds system dealer in Islamabad Pakistan</strong>, Kohinoor Audio Visual supplies CMX PA mixer amplifiers, dual UHF wireless &amp; wired microphones, portable PA speakers, and <strong>Dahua (Dauha) HDMI cables</strong>. Contact us for formal <strong>PA equipment price in Pakistan</strong>, <strong>mic prices in Islamabad</strong>, <strong>amplifier prices</strong>, <strong>speaker prices</strong>, and <strong>Dauha HDMI cable price in Pakistan</strong> quotes.
         </p>
       </div>
 
@@ -153,6 +153,30 @@ export const AudioEquipmentPage: React.FC<AudioEquipmentPageProps> = ({
               index={idx}
             />
           ))}
+        </div>
+
+        {/* Pro AV Cabling & Dahua (Dauha) HDMI Cable Banner */}
+        <div className="max-w-5xl mx-auto bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xs">
+          <div className="space-y-1.5 max-w-2xl">
+            <div className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">
+              Pro AV Cabling &amp; Interconnects · Ready Stock
+            </div>
+            <h3 className="text-base sm:text-lg font-extrabold text-slate-900">
+              Dahua (Dauha) High-Speed HDMI Cables &amp; Auditorium Cabling
+            </h3>
+            <p className="text-xs text-slate-600 leading-relaxed">
+              Shielded Dahua HDMI cables (standard classroom lengths and long auditorium runs) supplied for lossless 4K signal routing between Interactive LED displays, Digital Podiums, laptops, and Laser Projectors.
+            </p>
+          </div>
+          <a
+            href={`${BUSINESS_INFO.whatsappUrl}?text=${encodeURIComponent('Hello Kohinoor AV, please share the latest Dahua (Dauha) HDMI cable price in Pakistan and available cable lengths.')}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cursor-pointer px-5 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold rounded-xl transition-colors inline-flex items-center gap-2 shrink-0 self-start sm:self-auto"
+          >
+            <MessageSquare className="w-4 h-4 fill-current" />
+            <span>Check HDMI Cable Price</span>
+          </a>
         </div>
       </div>
     </div>

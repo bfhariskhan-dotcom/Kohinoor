@@ -23,9 +23,9 @@ const STATS: StatSlide[] = [
     icon: CheckCircle2
   },
   {
-    metric: '7 Global Partners',
-    label: 'Official Brands',
-    subtext: 'Mitsubishi, Casio, QOMO, Beterva & CMX',
+    metric: '10+ Global Brands',
+    label: 'Authorized Distribution',
+    subtext: 'Ingcreen, Sonnoc, Mitsubishi, Casio, Tenveo & CMX',
     icon: Truck
   },
   {

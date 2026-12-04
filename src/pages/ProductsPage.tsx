@@ -55,7 +55,7 @@ export const ProductsPage: React.FC<ProductsPageProps> = ({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search by model (e.g. BE-2300, XJ-V2, TP43), brand, or keyword..."
+              placeholder="Search model or brand (e.g. Ingcreen, Sonnoc, Standee, Tenveo, TP43, Casio)..."
               className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 bg-slate-50/50 focus:bg-white focus:outline-none focus:border-emerald-600 transition-colors"
             />
           </div>

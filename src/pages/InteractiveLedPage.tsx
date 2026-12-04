@@ -74,10 +74,10 @@ export const InteractiveLedPage: React.FC<InteractiveLedPageProps> = ({
           Category 01 · Collaborative Smart Displays
         </div>
         <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-          Interactive LED Displays (55" – 110")
+          Interactive LED Displays (55" – 110") &amp; Digital Standees
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Commercial 4K Ultra HD touch screens designed for modern smart classrooms, university lecture halls, and executive boardrooms. Available in 55", 65", 75", 85", 86", 98", and 110" diagonal sizes with 20-point multi-touch writing and Dual OS (Android + Windows OPS).
+          As a recognized <strong>distributor of interactive LED in Pakistan</strong>, <strong>Ingcreen distributor for Pakistan</strong>, and <strong>digital standee dealer in Pakistan Islamabad</strong>, Kohinoor Audio Visual supplies 55", 65", 75", 85", 86", 98", and 110" 4K smart displays plus floor-standing digital signage kiosks. Contact us for the latest <strong>interactive LED screen prices in Pakistan</strong>, <strong>best interactive LED prices in Pakistan</strong>, and <strong>digital standee price in Pakistan</strong> quotes.
         </p>
       </div>
 
@@ -253,10 +253,10 @@ export const InteractiveLedPage: React.FC<InteractiveLedPageProps> = ({
       <div className="space-y-6">
         <div className="max-w-2xl">
           <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
-            Interactive LED Display Series
+            Interactive LED &amp; Digital Standee Series
           </h2>
           <p className="text-xs text-slate-500 mt-1">
-            Supplied with dual styluses, wall mount or mobile trolley cart, remote control, and integrated whiteboard software.
+            Includes Ingcreen &amp; institutional 4K smart panels plus floor-standing digital standees with dual styluses, wall mount or trolley cart, and software.
           </p>
         </div>
 

@@ -36,7 +36,7 @@ export const MultimediaProjectorsPage: React.FC<MultimediaProjectorsPageProps> =
           Multimedia Projectors
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Ready-stock commercial and educational multimedia projectors from Japan’s trusted manufacturers—<strong>Mitsubishi Electric 8000 Series</strong> (UD8900U, UD8850U, WD8700U, XD8600U in White &amp; Black BL) and <strong>Casio XJ-S400UN / XJ-V100W LampFree Series</strong>.
+          Operating as a leading <strong>projector dealer in Islamabad</strong> since 1978, Kohinoor Audio Visual stocks commercial multimedia projectors from <strong>Mitsubishi Electric 8000 Series</strong> (UD8900U, UD8850U, WD8700U, XD8600U) and <strong>Casio XJ-S400UN / XJ-V100W LampFree</strong>, and fulfills institutional requests for <strong>Sonnoc laser projectors</strong>. Chat with us for the latest <strong>projector price in Pakistan</strong>, <strong>laser projector price in Pakistan</strong>, or <strong>Sonnoc laser projector price in Pakistan</strong>.
         </p>
       </div>
 

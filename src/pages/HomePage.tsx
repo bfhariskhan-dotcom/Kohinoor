@@ -9,6 +9,7 @@ import { GalleryMarquee } from '../components/GalleryMarquee';
 import { PartnersSection } from '../components/PartnersSection';
 import { AvSystemEstimator } from '../components/AvSystemEstimator';
 import { ScreenSizeVisualizer } from '../components/ScreenSizeVisualizer';
+import { AvBuyersGuide } from '../components/AvBuyersGuide';
 import {
   ArrowRight,
   MessageSquare,
@@ -46,10 +47,10 @@ export const HomePage: React.FC<HomePageProps> = ({
   // Representative hardware in exact ready-stock priority sequence 1 to 5 (zero prices)
   const featuredProducts = [
     PRODUCTS.find((p) => p.id === 'interactive-led-75-85-86'),
+    PRODUCTS.find((p) => p.id === 'digital-standee-kiosk'),
     PRODUCTS.find((p) => p.id === 'mitsubishi-8000-series-projector'),
     PRODUCTS.find((p) => p.id === 'casio-xj-s400un-projector'),
     PRODUCTS.find((p) => p.id === 'wall-mounted-projection-screen'),
-    PRODUCTS.find((p) => p.id === 'tripod-stand-projection-screen'),
     PRODUCTS.find((p) => p.id === 'black-digital-podium'),
     PRODUCTS.find((p) => p.id === 'tenveo-va3000e-conference-system'),
     PRODUCTS.find((p) => p.id === 'stage-teleprompter-tp43-tp55-tp65')
@@ -362,7 +363,10 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* 11. CONCISE FAQ SECTION */}
+      {/* 11. SEO EQUIPMENT & PROCUREMENT GUIDE (All 10 Product Lines) */}
+      <AvBuyersGuide onNavigate={onNavigate} onOpenQuoteModal={onOpenQuoteModal} />
+
+      {/* 12. CONCISE FAQ SECTION (All 8 Questions Synced with FAQPage Schema) */}
       <section className="max-w-4xl mx-auto px-4 sm:px-8 space-y-5">
         <div className="text-center space-y-1">
           <span className="text-[11px] font-bold text-emerald-700 uppercase tracking-wider">
@@ -374,7 +378,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
 
         <div className="space-y-2.5">
-          {FAQS.slice(0, 4).map((faq, index) => (
+          {FAQS.map((faq, index) => (
             <div
               key={index}
               className="bg-white rounded-xl border border-slate-200 overflow-hidden"

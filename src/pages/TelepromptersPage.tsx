@@ -40,7 +40,7 @@ export const TelepromptersPage: React.FC<TelepromptersPageProps> = ({
           Stage &amp; Floor Teleprompters (TP27–TP100)
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Professional Stage Monitor &amp; Floor Captioner style teleprompters from 27-inch up to 100-inch (TP27 through TP100) with crisp 1920 × 1080 Full HD panels, Foot Pedal &amp; Wireless Remote speed control, and HDMI, SDI &amp; Wireless input support.
+          Professional Stage Monitor &amp; Floor Captioner style teleprompters from 27-inch up to 100-inch (TP27 through TP100) with crisp 1920 × 1080 Full HD panels, Foot Pedal &amp; Wireless Remote speed control, and HDMI, SDI &amp; Wireless input support. Contact our Islamabad desk for the latest <strong>teleprompter price in Pakistan</strong>.
         </p>
       </div>
 

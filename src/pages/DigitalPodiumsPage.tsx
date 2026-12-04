@@ -48,7 +48,7 @@ export const DigitalPodiumsPage: React.FC<DigitalPodiumsPageProps> = ({
           Digital Podiums
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Ready-stock digital podiums engineered for lecture halls, auditoriums, and training centers across Pakistan—available in both <strong>Black Digital Podium</strong> and <strong>White Digital Podium</strong> finishes with dual gooseneck + 2 wireless handheld mics, 60W audio output, MP3/USB/SD/AUX panel, and 580 × 420 × 1100 mm build (29 kg).
+          One of the leading <strong>digital podium dealers in Pakistan</strong> since 1978, Kohinoor Audio Visual stocks both <strong>Black Digital Podium</strong> and <strong>White Digital Podium</strong> finishes with dual gooseneck + 2 wireless handheld mics, 60W audio output, MP3/USB/SD/AUX panel, and 580 × 420 × 1100 mm build (29 kg). Request official <strong>digital podium prices in Pakistan</strong> on WhatsApp.
         </p>
       </div>
 

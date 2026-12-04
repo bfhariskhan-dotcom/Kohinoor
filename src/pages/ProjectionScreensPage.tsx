@@ -35,7 +35,7 @@ export const ProjectionScreensPage: React.FC<ProjectionScreensPageProps> = ({
           Projection Screens
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          High-gain matte white projection screens engineered for crisp visibility in classrooms, corporate boardrooms, and auditoriums across Pakistan. Supplied separately in Tripod / Stand, Wall-Mounted Manual, and Electric Motorized configurations.
+          High-gain matte white projection screens engineered for classrooms, corporate boardrooms, and auditoriums across Pakistan. Supplied separately in Tripod / Stand, Wall-Mounted Manual, and Electric Motorized configurations—request updated <strong>projection screen prices in Pakistan</strong> via WhatsApp.
         </p>
       </div>
 

@@ -14,83 +14,83 @@ const DEFAULT_IMAGE = '/images/client-uploads/upload_5.jpg';
 const ROUTE_SEO: Record<PageId, RouteSeoMeta> = {
   home: {
     label: 'Home',
-    title: 'Kohinoor Audio Visual – AV Equipment Supplier Pakistan',
+    title: 'Kohinoor Audio Visual – AV Equipment & Ingcreen Distributor Pakistan',
     description:
-      'Authorized AV equipment supplier in Islamabad since 1978: Interactive LEDs, Mitsubishi & Casio projectors, screens, digital podiums, Tenveo & teleprompters.',
+      'Authorized AV dealer in Islamabad since 1978: Ingcreen Interactive LEDs, Sonnoc/Casio Laser Projectors, Digital Standees, Podiums, Tenveo & PA Sound Systems.',
     keywords:
-      'Kohinoor Audio Visual, AV Equipment Pakistan, Interactive LED Display Islamabad, Casio XJ-S400UN, Mitsubishi 8000 Series Projector, Black White Digital Podium, Tenveo TEVO-VA3000E',
+      'Kohinoor Audio Visual, Projector dealer in Islamabad, Projector price in Pakistan, Laser projector price in Pakistan, Sonnoc laser projector price in Pakistan, Interactive LED screen prices in Pakistan, Distributor of interactive LED in Pakistan, Ingcreen distributor for Pakistan, Best interactive LED prices in Pakistan, Teleprompter price in Pakistan, Projection screen prices in Pakistan, Video conference price in Pakistan, Tenveo video conference price in Pakistan, Best video conference in Pakistan, Audio conference supplier in Pakistan, Audio conference price in Pakistan, Digital podium prices in Pakistan, Digital podium dealers in Pakistan, Digital standee price in Pakistan, Digital standee dealer in Pakistan Islamabad, Sound system dealer in Islamabad Pakistan, Sounds system dealer in Islamabad Pakistan, PA Equipment price in Pakistan, Mic prices in Islamabad, Amplifier prices, Speaker prices, Dauha hdmi cable price in Pakistan, Dahua HDMI cable Pakistan',
     image: '/images/client-uploads/upload_5.jpg'
   },
   products: {
     label: 'All Products',
-    title: 'AV Equipment Catalog | Kohinoor Audio Visual Pakistan',
+    title: 'AV Equipment Catalog | Interactive LEDs, Projectors & Podiums Pakistan',
     description:
-      'Browse ready-stock 4K Interactive LEDs, Mitsubishi & Casio projectors, projection screens, digital podiums, Tenveo conferencing, and stage teleprompters.',
+      'Browse ready-stock Ingcreen Interactive LEDs, Sonnoc/Casio/Mitsubishi projectors, Digital Standees, Screens, Digital Podiums, Tenveo, Teleprompters & PA Sound Systems.',
     keywords:
-      'AV Catalog Pakistan, Interactive LEDs, Mitsubishi UD8900U, Casio XJ-S400UN, Projection Screens, Digital Podiums, Tenveo VA3000E, Stage Teleprompters',
+      'AV Catalog Pakistan, Ingcreen distributor for Pakistan, Sonnoc laser projector price in Pakistan, Digital standee dealer in Pakistan Islamabad, Digital podium dealers in Pakistan, Projection screen prices in Pakistan, PA Equipment price in Pakistan',
     image: '/images/products/product_6.jpg'
   },
   'interactive-led-displays': {
-    label: 'Interactive LED Displays',
-    title: 'Interactive LED Displays (55"-110") | Kohinoor AV',
+    label: 'Interactive LED Displays & Digital Standees',
+    title: 'Interactive LED Screens (55"-110") & Digital Standees | Ingcreen Pakistan',
     description:
-      '4K Ultra HD 20-point touch Interactive LED Displays (55", 65", 75", 85", 86", 98", 110") with Dual OS Android + Windows OPS in Pakistan.',
+      'Distributor of Interactive LED in Pakistan & Ingcreen distributor for Pakistan (55"-110"), plus Floor-Standing Digital Standees in Islamabad. Check best prices in Pakistan.',
     keywords:
-      'Interactive LED Display Pakistan, 75 inch Interactive Flat Panel, 86 inch Smart Board Islamabad, 4K Touch LED Classroom Pakistan',
+      'Interactive LED screen prices in Pakistan, Distributor of interactive LED in Pakistan, Ingcreen distributor for Pakistan, Best interactive LED prices in Pakistan, Digital standee price in Pakistan, Digital standee dealer in Pakistan Islamabad',
     image: '/images/products/product_6.jpg'
   },
   'multimedia-projectors': {
     label: 'Multimedia Projectors',
-    title: 'Mitsubishi & Casio Projectors | Kohinoor AV Pakistan',
+    title: 'Projector Dealer in Islamabad | Sonnoc, Casio & Mitsubishi Laser Projectors',
     description:
-      'Ready-stock Mitsubishi 8000 Series (UD8900U, UD8850U, WD8700U, XD8600U) and Casio XJ-S400UN & XJ-V100W LampFree projectors across Pakistan.',
+      'Trusted projector dealer in Islamabad offering Mitsubishi 8000 Series, Casio LampFree & Sonnoc laser projectors. Check latest projector & laser projector price in Pakistan.',
     keywords:
-      'Casio XJ-S400UN Pakistan, Casio XJ-V100W, Mitsubishi UD8900U, Mitsubishi 8000 Series Projector, LampFree Laser LED Projector Islamabad',
+      'Projector dealer in Islamabad, Projector price in Pakistan, Laser projector price in Pakistan, Sonnoc laser projector price in Pakistan, Casio XJ-S400UN Pakistan, Mitsubishi UD8900U',
     image: '/images/real-stock/casio-xj-s400un.jpg'
   },
   'projection-screens': {
     label: 'Projection Screens',
-    title: 'Wall-Mounted & Tripod Projection Screens | Kohinoor AV',
+    title: 'Projection Screen Prices in Pakistan | Tripod, Wall & Motorized Screens',
     description:
-      'High-gain matte white Wall-Mounted, Portable Tripod / Floor Stand, and Electric Motorized RF projection screens from 6x6 to 13x10 ft in Pakistan.',
+      'High-gain matte white Wall-Mounted, Tripod Stand, and Motorized RF projection screens (6x6 to 13x10 ft). Contact Kohinoor AV for projection screen prices in Pakistan.',
     keywords:
-      'Wall Mounted Projection Screen Pakistan, Portable Tripod Projection Screen Islamabad, Motorized RF Projector Screen 10x8 12x9',
+      'Projection screen prices in Pakistan, Wall Mounted Projection Screen Pakistan, Portable Tripod Projection Screen Islamabad, Motorized RF Projector Screen 10x8 12x9',
     image: '/images/real-stock/wall-screen-clean.jpg'
   },
   'digital-podiums': {
     label: 'Digital Podiums',
-    title: 'Black & White Digital Podiums (60W) | Kohinoor AV',
+    title: 'Digital Podium Dealers in Pakistan | Black & White Podiums (60W)',
     description:
-      'Ready-stock Black & White Digital Podiums with dual gooseneck mics, 2 wireless mics, 60W audio, MP3/USB/SD/AUX panel (580x420x1100 mm, 29 kg).',
+      'Authorized digital podium dealers in Pakistan: Black & White Digital Podiums (dual gooseneck, 2 wireless mics, 60W audio) & 43" smart rostrums. Ask digital podium prices in Pakistan.',
     keywords:
-      'Digital Podium Pakistan, Black Digital Podium, White Digital Podium, Smart Rostrum Islamabad, Lectern 60W Audio 2 Wireless Mics',
+      'Digital podium prices in Pakistan, Digital podium dealers in Pakistan, Black Digital Podium, White Digital Podium, Smart Rostrum Islamabad',
     image: '/images/real-stock/digital-podium-black.jpg'
   },
   'conference-systems': {
-    label: 'Video Conferencing & Conference Systems',
-    title: 'Tenveo TEVO-VA3000E & BETERVA BE-2300 | Kohinoor AV',
+    label: 'Video Conferencing & Audio Conference Systems',
+    title: 'Best Video & Audio Conference Supplier in Pakistan | Tenveo & BETERVA',
     description:
-      'All-in-one Tenveo TEVO-VA3000 / TEVO-VA3000E 10X Zoom HD 1080p video conferencing kit and BETERVA BE-2300 Chairman & Delegate audio units.',
+      'Leading video & audio conference supplier in Pakistan: Tenveo TEVO-VA3000E 10X Zoom kit & BETERVA BE-2300 Chairman/Delegate systems. Ask Tenveo & audio conference price in Pakistan.',
     keywords:
-      'Tenveo TEVO-VA3000 Pakistan, Tenveo TEVO-VA3000E Islamabad, BETERVA BE-2300 Chairman Delegate Microphone System, Video Conferencing Pakistan',
+      'Video conference price in Pakistan, Tenveo video conference price in Pakistan, Best video conference in Pakistan, Audio conference supplier in Pakistan, Audio conference price in Pakistan, BETERVA BE-2300',
     image: '/images/real-stock/tenveo-va3000e.jpg'
   },
   teleprompters: {
     label: 'Teleprompters (Stage & Floor Series)',
-    title: 'Stage & Floor Teleprompters (TP27-TP100) | Kohinoor AV',
+    title: 'Teleprompter Price in Pakistan | Stage & Floor Teleprompters (TP27-TP100)',
     description:
-      'Full HD 1920x1080 Stage Monitor & Floor Captioner Teleprompters (TP27 to TP100, 27"-100") with Foot Pedal, Remote Control & HDMI/SDI/Wireless.',
+      'Full HD 1920x1080 Stage Monitor & Floor Captioner Teleprompters (TP27-TP100, 27"-100") with Foot Pedal, Remote & HDMI/SDI. Request latest teleprompter price in Pakistan.',
     keywords:
-      'Stage Teleprompter Pakistan, Floor Captioner Teleprompter TP27 TP43 TP55 TP100, Teleprompter Foot Pedal HDMI SDI Islamabad',
+      'Teleprompter price in Pakistan, Stage Teleprompter Pakistan, Floor Captioner Teleprompter TP27 TP43 TP55 TP100, Teleprompter Islamabad',
     image: '/images/products/product_2.jpg'
   },
   'audio-equipment': {
-    label: 'Audio Equipment',
-    title: 'CMX Audio Amplifiers & Wireless Mics | Kohinoor AV',
+    label: 'PA Sound Systems, Mics & Dahua HDMI Cables',
+    title: 'Sound System Dealer in Islamabad Pakistan | PA Equipment, Mics & Dahua HDMI',
     description:
-      'Commercial CMX EA-120 / EA-240A PA mixer amplifiers, dual UHF wireless microphones, wired gooseneck mics, and Edifier portable PA systems.',
+      'Sound system dealer in Islamabad Pakistan for CMX amplifiers, wireless & podium mics, PA speakers & Dahua (Dauha) 4K HDMI cables. Request PA equipment & mic prices in Islamabad.',
     keywords:
-      'CMX EA-120 Amplifier Pakistan, CMX WM-U200B Wireless Microphone, Podium Gooseneck Mic Islamabad, Commercial PA Sound System',
+      'Sounds system dealer in Islamabad Pakistan, Sound system dealer in Islamabad Pakistan, PA Equipment price in Pakistan, Mic prices in Islamabad, Amplifier prices, Speaker prices, Dauha hdmi cable price in Pakistan, Dahua HDMI cable price in Pakistan',
     image: '/images/real-stock/cmx-ea-amplifier.png'
   },
   'projector-mounting-kits': {
@@ -221,13 +221,13 @@ export function applyRouteSeo(page: PageId, product: Product | null) {
   const categoryUrl = `${base}${getRoutePath(page)}`;
 
   const title = product
-    ? `${product.name.slice(0, 48)} | Kohinoor AV`
+    ? `${product.name.slice(0, 48)} | Kohinoor AV Pakistan`
     : routeMeta.title;
   const description = product
-    ? product.description.slice(0, 158)
+    ? `${product.name} in Pakistan & Islamabad — ${product.description.slice(0, 115)}`
     : routeMeta.description;
   const keywords = product
-    ? `${product.name}, ${product.modelNumber || ''}, ${product.brand || 'Kohinoor AV'}, ${product.categoryLabel}, Pakistan, Islamabad`
+    ? `${product.name}, ${product.name} price in Pakistan, ${product.modelNumber || ''}, ${product.brand || 'Kohinoor AV'}, ${product.categoryLabel}, Islamabad, Pakistan`
     : routeMeta.keywords;
   const imageUrl = resolveAbsoluteImage(product ? product.image : routeMeta.image);
   const robotsValue =
